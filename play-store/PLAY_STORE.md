@@ -2,7 +2,7 @@
 
 Son güncelleme: 20 Kasım 2026 · Paket adı: `com.miniplaygames.app` · Sürüm: 1.1 (versionCode 2)
 
-`[KÖŞELİ PARANTEZ]` olan yerleri kendi bilgilerinle değiştir.
+Geliştirici: **Peker** · İletişim: **peker9806@gmail.com**
 
 ---
 
@@ -11,7 +11,7 @@ Son güncelleme: 20 Kasım 2026 · Paket adı: `com.miniplaygames.app` · Sürü
 - [ ] **Paket adı kararı:** `com.miniplaygames.app` olarak ayarlandı. İlk yüklemeden sonra **asla değiştirilemez**. Farklı bir ad istiyorsan `app/build.gradle.kts` içindeki `applicationId`'yi yüklemeden ÖNCE değiştir.
 - [ ] **Yükleme anahtarı (.jks):** Android Studio → Build → Generate Signed App Bundle → Create new. Proje klasörünün DIŞINA kaydet ve **dosyayı + şifreleri yedekle**.
 - [ ] **Release sürümünü telefonda dene:** Küçültülmüş (R8) sürüm bazen sadece çalışırken ortaya çıkan hatalar verir. 4 oyunu, mağazayı, hangarı, profili, görevleri ve bildirim iznini baştan sona dene.
-- [ ] **Gizlilik politikası:** `docs/privacy-policy.html` içindeki `[GELİŞTİRİCİ ADI]` ve `[E-POSTA ADRESİN]` yerlerini doldur. GitHub Pages ile yayınlanır: https://sevvalpeker.github.io/retro/privacy-policy.html
+- [ ] **Gizlilik politikası:** Metin hazır. GitHub'da Settings → Pages → "Deploy from a branch" → `main` / `/docs` → Save ile yayınla. Adres: https://sevvalpeker.github.io/retro/privacy-policy.html
 - [ ] **Görseller:** 512×512 simge, 1024×500 öne çıkan grafik, en az 2 ekran görüntüsü (bkz. bölüm 2).
 
 > Not: Paket adı değiştiği için telefondaki eski test sürümü ayrı bir uygulama olarak kalır (eski kayıtlar yeni sürüme taşınmaz). Eskisini silebilirsin.
@@ -70,7 +70,8 @@ Kısa molalar da uzun oyun seansları da için ideal. Hemen indir ve rekorunu k�
 
 **Uygulama kategorisi:** Oyun → Arcade (alternatif: Gündelik / Casual)
 **Etiketler:** Arcade, Bulmaca, Gündelik, Çevrimdışı
-**İletişim e-postası:** `[E-POSTA ADRESİN]` (mağazada herkese açık görünür)
+**Geliştirici adı:** Peker (Play Console hesabında "Geliştirici adı" olarak bunu yaz)
+**İletişim e-postası:** `peker9806@gmail.com` (mağazada herkese açık görünür)
 **Gizlilik politikası URL'si:** `https://sevvalpeker.github.io/retro/privacy-policy.html`
 
 ---
