@@ -1,0 +1,9 @@
+# Satır sonları: gradlew Mac/Linux'ta çalışsın diye LF, .bat Windows için CRLF
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+
+# İkili dosyalar
+*.jar binary
+*.png binary
+*.webp binary

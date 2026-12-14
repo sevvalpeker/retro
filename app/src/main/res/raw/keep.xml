@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- player_ship, SpaceWarriorEntities.kt içinde getIdentifier ile adıyla yükleniyor;
+     kaynak küçültme onu silmesin diye korunuyor. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/player_ship" />

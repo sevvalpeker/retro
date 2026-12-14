@@ -1,0 +1,26 @@
+# --- Android Studio / Gradle ---
+*.iml
+.gradle
+.kotlin
+/build
+/captures
+.externalNativeBuild
+.cxx
+# Bilgisayara özel ayarlar (SDK yolu vb.)
+local.properties
+# IDE ayarları kişiye özeldir
+.idea/
+.DS_Store
+
+# --- Derlenmiş çıktılar (büyük; GitHub'a gerek yok) ---
+*.apk
+*.aab
+/app/release/
+/app/debug/
+
+# --- GİZLİ: imzalama anahtarı ve şifreleri ASLA yüklenmemeli ---
+*.jks
+*.keystore
+*.p12
+keystore.properties
+signing.properties
