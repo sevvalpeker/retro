@@ -4,6 +4,10 @@
 
 Kotlin ve Jetpack Compose ile yazılmış bir Android uygulaması. Görsellerin, müziklerin ve ses efektlerinin neredeyse tamamı **kodla üretilir**: dışarıdan ses ya da müzik dosyası yoktur.
 
+📥 **Dene:** [En son APK'yı indir](https://github.com/sevvalpeker/retro/releases/latest) (Android 8.0 ve üzeri)
+
+<!-- EKRAN_GORUNTULERI -->
+
 ---
 
 ## 🎮 Oyunlar
@@ -35,6 +39,18 @@ Kotlin ve Jetpack Compose ile yazılmış bir Android uygulaması. Görsellerin,
 | Kayıt | `SharedPreferences` (yalnızca cihazda) |
 | Min / Hedef SDK | 26 (Android 8.0) / 36 |
 | Derleme | Gradle 9.4, Android Gradle Plugin 9.1, JDK 21 |
+
+## 🧠 Öne çıkan teknik çözümler
+
+Projede karşılaşılan bazı zorluklar ve nasıl çözüldükleri:
+
+- **Oyun döngüsü ve iş parçacığı güvenliği:** Space Warrior kendi iş parçacığında 60 FPS döner. Dokunmalar ana iş parçacığından gelir; ikisi aynı düşman listesine aynı anda dokunup uygulamayı çökertmesin diye dokunmalar ve arayüz komutları bir `ConcurrentLinkedQueue` ile kuyruğa alınıp oyun döngüsünde işlenir.
+- **Her ekrana uyum:** Oyun her cihazda 1080 birim genişliğinde sanal bir alanda çalışır; çizim ve dokunma koordinatları ekrana ölçeklenir. Böylece tüm boyutlar ve konumlar her telefonda aynı oranda kalır.
+- **Performans:** Oyun döngüsünde her karede yeni nesne oluşturulmaz: mermiler ve parçacıklar nesne havuzundan (`ObjectPool`) gelir, listeler tek geçişte temizlenir, `Paint` nesneleri yeniden kullanılır. Bu, çöp toplayıcının yol açtığı takılmaları azaltır.
+- **2048'de kayan taş animasyonu:** Her taşın bir kimliği vardır ve hamlede kimlik taşla birlikte hareket eder; arayüz taşı eski konumundan yenisine kaydırır. Birleşmede yutulan taş kısa süreliğine "hayalet" olarak çizilir. Bir hamlede bir taşın yalnızca bir kez birleşebilmesi (`[2,2,4]` → `[4,4]`) kurala uygun şekilde uygulanır.
+- **Kodla ses sentezi:** Müzikler ve efektler ilk açılışta kodla üretilir: FM elektrikli piyano, çan, marimba, pad ve yumuşak davul sesleri, sıcaklık filtresi ve oda yankısı (Freeverb benzeri). Müzik döngülerinde taşan yankı başa eklenerek kesintisiz döngü elde edilir. Uygulama boyutu artmaz ve telif sorunu oluşmaz.
+- **Oyun ekonomisinde istismarı önleme:** Coin ödülü, her oyunun ödenmiş puanı takip edilerek bir kez verilir (coin ile devam edilip tekrar kaybedilince sadece yeni puanlar sayılır). Geri alma ve devam fiyatları her kullanımda artar; 2048 taşını oluşturan hamle geri alınamaz, böylece ödül tekrar tekrar toplanamaz.
+- **Testler:** Oyun kuralları için birim testleri (`app/src/test`).
 
 ### Proje yapısı
 
