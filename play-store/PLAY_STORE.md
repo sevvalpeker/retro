@@ -20,9 +20,9 @@ Son güncelleme: 20 Kasım 2026 · Paket adı: `com.miniplaygames.app` · Sürü
 
 ## 1. Mağaza girişi (Store listing)
 
-**Uygulama adı** (en fazla 30 karakter — bu 23)
+**Uygulama adı** (en fazla 30 karakter)
 ```
-Retro: 4 Oyun Bir Arada
+Retro
 ```
 
 **Kısa açıklama** (en fazla 80 karakter — bu 80)
