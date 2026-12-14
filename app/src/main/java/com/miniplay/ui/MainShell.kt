@@ -151,7 +151,7 @@ fun SplashOverlay(onDone: () -> Unit) {
         PastelBackground()
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Row {
-                "MINIPLAY".forEachIndexed { i, ch ->
+                "RETRO".forEachIndexed { i, ch ->
                     val local = ((t * 1.8f) - i * 0.07f).coerceIn(0f, 1f)
                     val bounce = if (local < 0.5f) local * 2f * 1.25f else 1.25f - (local - 0.5f) * 0.5f
                     Text(
@@ -175,7 +175,7 @@ fun SplashOverlay(onDone: () -> Unit) {
 private data class OnbPage(val emoji: String, val color: Color, val title: String, val text: String)
 
 private val onboardingPages = listOf(
-    OnbPage("👋", Pastel.yellow, "MiniPlay'e hoş geldin!", "Dört oyun, tek uygulama: Space Warrior, Block Blaster, Yılan ve 2048. Hepsi internetsiz çalışır."),
+    OnbPage("👋", Pastel.yellow, "Retro'ya hoş geldin!", "Dört oyun, tek uygulama: Space Warrior, Block Blaster, Yılan ve 2048. Hepsi internetsiz çalışır."),
     OnbPage("🪙", Pastel.pink, "Oyna, coin kazan", "Her oyunda puanın coin'e dönüşür. Coin'lerle güçlendirme, gemi ve renk teması alabilirsin."),
     OnbPage("🎯", Pastel.mint, "Her gün yeni görevler", "Günlük 3 görevi bitir, bonusu kap. Haftalık etkinlikte sadece o hafta alınabilen temaları kazan!"),
     OnbPage("🏅", Pastel.lilac, "Rozetleri topla", "Yaygından efsaneviye 44 rozet var. Koleksiyonu tamamla, sandıkları aç, en büyük ödülü kazan."),

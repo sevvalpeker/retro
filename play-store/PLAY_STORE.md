@@ -1,4 +1,4 @@
-# MiniPlay – Google Play Yükleme Rehberi
+# Retro – Google Play Yükleme Rehberi
 
 Son güncelleme: 20 Kasım 2026 · Paket adı: `com.miniplaygames.app` · Sürüm: 1.1 (versionCode 2)
 
@@ -11,7 +11,7 @@ Son güncelleme: 20 Kasım 2026 · Paket adı: `com.miniplaygames.app` · Sürü
 - [ ] **Paket adı kararı:** `com.miniplaygames.app` olarak ayarlandı. İlk yüklemeden sonra **asla değiştirilemez**. Farklı bir ad istiyorsan `app/build.gradle.kts` içindeki `applicationId`'yi yüklemeden ÖNCE değiştir.
 - [ ] **Yükleme anahtarı (.jks):** Android Studio → Build → Generate Signed App Bundle → Create new. Proje klasörünün DIŞINA kaydet ve **dosyayı + şifreleri yedekle**.
 - [ ] **Release sürümünü telefonda dene:** Küçültülmüş (R8) sürüm bazen sadece çalışırken ortaya çıkan hatalar verir. 4 oyunu, mağazayı, hangarı, profili, görevleri ve bildirim iznini baştan sona dene.
-- [ ] **Gizlilik politikası:** `privacy-policy.html` içindeki `[GELİŞTİRİCİ ADI]` ve `[E-POSTA ADRESİN]` yerlerini doldur, herkese açık bir adreste yayınla (GitHub Pages / Google Sites).
+- [ ] **Gizlilik politikası:** `docs/privacy-policy.html` içindeki `[GELİŞTİRİCİ ADI]` ve `[E-POSTA ADRESİN]` yerlerini doldur. GitHub Pages ile yayınlanır: https://sevvalpeker.github.io/retro/privacy-policy.html
 - [ ] **Görseller:** 512×512 simge, 1024×500 öne çıkan grafik, en az 2 ekran görüntüsü (bkz. bölüm 2).
 
 > Not: Paket adı değiştiği için telefondaki eski test sürümü ayrı bir uygulama olarak kalır (eski kayıtlar yeni sürüme taşınmaz). Eskisini silebilirsin.
@@ -20,9 +20,9 @@ Son güncelleme: 20 Kasım 2026 · Paket adı: `com.miniplaygames.app` · Sürü
 
 ## 1. Mağaza girişi (Store listing)
 
-**Uygulama adı** (en fazla 30 karakter — bu 26)
+**Uygulama adı** (en fazla 30 karakter — bu 23)
 ```
-MiniPlay: 4 Oyun Bir Arada
+Retro: 4 Oyun Bir Arada
 ```
 
 **Kısa açıklama** (en fazla 80 karakter — bu 80)
@@ -32,7 +32,7 @@ Uzay savaşı, blok bulmaca, yılan ve 2048 tek uygulamada. Reklamsız, internet
 
 **Tam açıklama** (en fazla 4000 karakter)
 ```
-MiniPlay, dört farklı oyunu tek bir uygulamada toplar. İnternet gerekmez, reklam yoktur, gerçek parayla satın alma yoktur. Aç ve oyna!
+Retro, dört farklı oyunu tek bir uygulamada toplar. İnternet gerekmez, reklam yoktur, gerçek parayla satın alma yoktur. Aç ve oyna!
 
 🚀 SPACE WARRIOR
 Tiran Kraal'ın Karanlık Filosu galaksiyi yutuyor ve sen son Işık Kanadı pilotusun. 10 sektör, 1000 seviye! Her seviyenin kendi zorluğu var: hız fırtınaları, kamikaze yağmurları, nişancı pusuları, elit muhafızlar. Dev boss'ları alt et, yolda Hızlı Atış, Sert Atış ve Çoklu Atış güçlerini topla. Hangarda gemini geliştir, yeni gemiler aç ve sonunda amiral gemisi Leviathan Prime ile yüzleş.
@@ -71,7 +71,7 @@ Kısa molalar da uzun oyun seansları da için ideal. Hemen indir ve rekorunu k�
 **Uygulama kategorisi:** Oyun → Arcade (alternatif: Gündelik / Casual)
 **Etiketler:** Arcade, Bulmaca, Gündelik, Çevrimdışı
 **İletişim e-postası:** `[E-POSTA ADRESİN]` (mağazada herkese açık görünür)
-**Gizlilik politikası URL'si:** `privacy-policy.html` dosyasını yayınladığın adres
+**Gizlilik politikası URL'si:** `https://sevvalpeker.github.io/retro/privacy-policy.html`
 
 ---
 
@@ -90,7 +90,7 @@ Kısa molalar da uzun oyun seansları da için ideal. Hemen indir ve rekorunu k�
 ## 3. Uygulama içeriği (App content) formları
 
 ### Gizlilik politikası
-Yayınladığın `privacy-policy.html` adresini gir.
+Şu adresi gir: `https://sevvalpeker.github.io/retro/privacy-policy.html`
 
 ### Reklamlar
 **"Hayır, uygulamamda reklam yok."**

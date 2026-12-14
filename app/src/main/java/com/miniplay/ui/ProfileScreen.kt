@@ -192,7 +192,7 @@ fun ProfileScreen(coinsVm: CoinsViewModel, onBack: () -> Unit) {
                         Button(onClick = {
                             val send = Intent(Intent.ACTION_SEND).apply {
                                 type = "text/plain"
-                                putExtra(Intent.EXTRA_TEXT, "MiniPlay'de benimle yarış! 🎮\nProfilinde 'Arkadaş ekle' kısmına bu kodu yapıştır:\n$code")
+                                putExtra(Intent.EXTRA_TEXT, "Retro'da benimle yarış! 🎮\nProfilinde 'Arkadaş ekle' kısmına bu kodu yapıştır:\n$code")
                             }
                             context.startActivity(Intent.createChooser(send, "Kodu paylaş"))
                         }, colors = ButtonDefaults.buttonColors(containerColor = Gold, contentColor = Color.Black)) { Text("📤 Paylaş") }
